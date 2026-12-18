@@ -33,7 +33,7 @@ This README describes the intended repository scope and does not imply implement
 
 **Belongs here:** Reusable Wasm module/component integration, WIT/ABI adapters, host/guest interop and compatible packaging utilities.
 
-**Belongs elsewhere:** Wasm compiler backend/lowering belongs in atto-source.wasm; Rust compiler-to-Wasm in atto-source.rs; deployment in atto-playground.
+**Belongs elsewhere:** Wasm compiler backend/lowering belongs in atto-runtime.wasm; Rust compiler-to-Wasm in atto-source.rs; deployment in atto-playground.
 
 **Security and portability boundary:** Separate browsers' WebAssembly APIs from native Wasmtime hosts; verify import signatures, linear-memory bounds, capability admission and target-specific negative tests.
 
